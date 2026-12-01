@@ -1,5 +1,5 @@
 {
-  "version": 61,
+  "version": 62,
   "videos": [
      {
       "title": "Villa Turco Berti",
@@ -288,17 +288,6 @@
       "description": "An underground-style promotional film that blends raw aesthetics with refined craftsmanship."
      },
      {
-      "title": "AI Spec Spot",
-      "videoURL": "https://youtu.be/1ZgxbIhdK7o",
-      "youtubeID": "1ZgxbIhdK7o",
-      "year": "2026",
-      "role": "Director",
-      "project": "Personal Project",
-      "client": "Personal Project",
-      "category": "AI / Brand",
-      "description": "An experimental, cinematic-style commercial for Porsche, created entirely using artificial intelligence tools. A conceptual commercial created to explore the potential of generative AI in high-end automotive advertising."
-     },
-     {
       "title": "Tradition",
       "videoURL": "https://youtu.be/J1n1DXrGGQQ",
       "youtubeID": "J1n1DXrGGQQ",
@@ -387,17 +376,6 @@
       "description": "A heartfelt initiative dedicated to our animal friends, aimed at raising awareness about adopting dogs that have been abandoned or abused."
      },
      {
-      "title": "Adamello",
-      "videoURL": "https://youtu.be/c8quNJal-Ts",
-      "youtubeID": "c8quNJal-Ts",
-      "year": "2025",
-      "role": "Filmmaker",
-      "project": "Spot",
-      "client": "Adamello Magazine",
-      "category": "Brand",
-      "description": "Welcome to a sensory journey: 'Living the Mountains' is Adamello Magazine’s feature dedicated to Ponte di Legno, a gem nestled in the Alps where tradition meets elegance."
-     },
-     {
       "title": "Parking Lot Documentary",
       "videoURL": "https://youtu.be/O5PYIXyfF4w",
       "youtubeID": "O5PYIXyfF4w",
@@ -408,28 +386,6 @@
       "category": "Documentary",
       "description": "In this documentary, I take you inside the heart and soul of a vibrant, living project. Through cinematic footage, candid moments, and intimate interviews with the key figures of this scene."
      },
-     {
-      "title": "Highlights",
-      "videoURL": "https://youtu.be/c4sx3GvcSqg",
-      "youtubeID": "c4sx3GvcSqg",
-      "year": "2025",
-      "role": "Filmmaker",
-      "project": "Showreel 2025",
-      "client": "Career Selection",
-      "category": "Showreel",
-      "description": "Showreel 2025 presents a curated selection of the best works."
-    },
-    {
-      "title": "Wedding Part I",
-      "videoURL": "https://youtu.be/eR2bitV6NPk",
-      "youtubeID": "eR2bitV6NPk",
-      "year": "2025",
-      "role": "Filmmaker",
-      "project": "Wedding",
-      "client": "Leo & Chiara",
-      "category": "Wedding",
-      "description": "Before the big celebration, the real beginning. An intimate day with close family only for Leonardo & Chiara. A simple, honest day made of hugs and glances that need no words."
-    },
     {
       "title": "AI Easter",
       "videoURL": "https://youtu.be/tiFptFxlWPQ",
